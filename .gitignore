@@ -1,0 +1,33 @@
+# Node
+node_modules/
+dist/
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+nusa_ai/
+.venv/
+
+# Backend secrets
+backend/.env
+
+# Frontend env
+frontend/.env
+
+# Qdrant local storage
+qdrant_storage/
+storage/
+
+# Large data files
+backend/data/raw/*.pdf
+backend/data/processed/
+backend/embeddings/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
